@@ -1,7 +1,7 @@
 # 競争的資金・奨学金獲得実績
 
 ## 所属学生の獲得実績
-- 浦宗 龍生 [AI for Scienceによる科学研究革新プログラム「AI for Science萌芽的挑戦研究創出事業（SPReAD）」](https://www.mext.go.jp/aifors_spread/), 令和8年度 第2回公募, 3,900,000円, 2026.
+- 浦宗 龍生：[AI for Scienceによる科学研究革新プログラム「AI for Science萌芽的挑戦研究創出事業（SPReAD）」](https://www.mext.go.jp/aifors_spread/), 令和8年度 第2回公募, 3,900,000円, 2026.
 - 政岡 幹也: [公益財団法人アイコム電子通信工学振興財団](https://www.icom.or.jp/) 令和8年度(第23期)奨学生, 600,000円, 2026.
 - 井上 想子: [公益財団法人アイコム電子通信工学振興財団](https://www.icom.or.jp/) 令和8年度(第23期)奨学生, 600,000円, 2026.
 - 田中 聖也: [理工学会補助](https://www.rikou.ryukoku.ac.jp/gakkai/), 50,000円，2024.
