@@ -1,15 +1,14 @@
 ---
+layout: default
+kind: article
 title: 国際会議AHs 2026で本学グループがBest Demo Honorable Mentionを受賞
+heading: "国際会議で\n最優秀デモ特別賞"
+day: 2026年3月19日
+lead: パラクライミング支援を目指すARサイトガイド・システムが国際的に高評価
 ---
-
-# 国際会議AHs 2026で本学グループがBest Demo Honorable Mentionを受賞
-
-## パラクライミング支援を目指すARサイトガイド・システムが国際的に高評価
-
 2026年3月19日，沖縄先端科学技術大学院大学（OIST）で開催された国際会議 Augmented Humans International Conference 2026（AHs 2026） において，政岡幹也さん（当時B4、現M1），寺田倫太郎さん（2024年度学部卒業生），池田聖（先端理工学部知能情報メディア課程・教授）のグループが，Best Demo Honorable Mention（最優秀デモ特別賞） を受賞しました。
 
-![賞状を持つ政岡](/photo/20260319_AHs2026_Masaoka.jpg)
-![賞状](/photo/20260319_AHs2026_best_demo_honorable_mention.png)
+<div class="pics pair"><img src="../photo/20260319_AHs2026_Masaoka.jpg" alt="賞状を持つ政岡"><img loading="lazy" src="../photo/20260319_AHs2026_best_demo_honorable_mention.webp" alt="賞状"></div>
 
 AHsは，人間の身体機能や知覚，行動を拡張する技術を扱うACM公認の国際会議であり，今年で17回目の開催となります。
 今回のデモセッションでは34件の展示発表が行われ，その中から Best Demo Award が1件，Best Demo Honorable Mention が2件選出されました。
@@ -23,7 +22,7 @@ AHsは，人間の身体機能や知覚，行動を拡張する技術を扱うAC
 開発したシステムでは，立体音響に加えて，利用者の視線や頭部姿勢に応じて音声提示の仕方を変えることで，クライミングホールドの位置を見つけやすく伝えます。
 実際の障害者対応クライミングジム（Rock on the Beach，京田辺市）において，晴眼者が目隠しをした状態で登攀実験を行い，システムの有効性を検証しました。
 
-![デモ風景](/photo/20260318_AHs2026_demo.jpg)
+<div class="pics one"><img loading="lazy" src="../photo/20260318_AHs2026_demo.jpg" alt="デモ風景"></div>
 
 デモ本番は3月18日午後に行われました。会場ではポスター発表に加え，来場者が複数種類の音声提示を体験しながら，ホールドの見つけやすさの違いを比較できる構成としました。ポスターパネルは2枚を用意し，そのうち1枚には模型のホールドを設置しました。参加者にはVRゴーグルを装着してもらい，視覚刺激を提示しない条件のもと，音だけを手がかりにホールドを探索してもらうデモを実施しました。さらに2台のiPadを設置し，どの位置のホールドから音が鳴っているかをリアルタイムで確認できる仕組みも整えました。30名以上が実際に体験し，およそ50名がポスター説明を聞きに訪れるなど，大きな反響がありました。
 
