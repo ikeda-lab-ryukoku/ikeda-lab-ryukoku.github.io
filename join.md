@@ -8,7 +8,7 @@ lang: en
 <main>
 <div class="jh"><div><h1>Join us</h1>
 <p>Ikeda Laboratory studies vision, in people and in machines, and what happens when a person cannot see. We welcome students and researchers from anywhere in the world, at any stage of life.</p></div>
-<figure><div class="ja" lang="ja">人と機械<br><span>見るを究める</span></div><figcaption>People and machines: mastering the art of seeing</figcaption></figure></div>
+<figure><div class="ja" lang="ja">人と機械、<br><span>見るを究める</span></div><figcaption>People and machines: mastering the art of seeing</figcaption></figure></div>
 <section id="who"><div class="eh"><h2>Who we welcome</h2><span class="ja" lang="ja">迎える</span></div><div class="rows"><div class="row"><h3>Master’s students</h3><p>Straight from university, or from another university or field.</p></div>
 <div class="row"><h3>Master’s students returning from work</h3><p>If you will have at least two years of work experience by the time you enroll, you can apply through the entrance examination for working adults.</p></div>
 <div class="row"><h3>Doctoral students</h3><p>With a research topic of your own.</p></div>
@@ -21,9 +21,9 @@ lang: en
 <div class="row"><h3>Master’s students and others</h3><ul><li>Visual SLAM: working out where a camera is, and what is around it, from its images</li><li>Augmented reality that uses machine learning</li><li>Human visual function</li><li>Human interfaces</li></ul></div>
 <div class="row"><h3>Lifelong learners and high school students</h3><p>No specialist knowledge is needed, only the wish to learn.</p></div></div></section>
 <section id="research"><div class="eh"><h2>What we work on</h2><span class="ja" lang="ja">見る</span></div><div class="three">
-<figure><img src="img/chart.jpg" alt="A chart used to test how the two eyes move together"><span class="ja" lang="ja">人の視覚</span><h3>Human vision</h3><p>Measuring where people look, and testing how well their eyes work, using head-mounted displays.</p></figure>
-<figure><img src="img/points.jpg" alt="Feature points found on a rock surface by a camera"><span class="ja" lang="ja">機械の視覚</span><h3>Computer vision</h3><p>Finding the position of a camera, and of the objects around it, from images alone.</p></figure>
-<figure><img src="img/route.jpg" alt="A climbing route drawn over a rock face"><span class="ja" lang="ja">拡張現実感</span><h3>Augmented reality</h3><p>Adding pictures and sound to the real world, including support for people who cannot see.</p></figure>
+<figure><img loading="lazy" src="img/chart.webp" alt="A chart used to test how the two eyes move together"><span class="ja" lang="ja">人の視覚</span><h3>Human vision</h3><p>Measuring where people look, and testing how well their eyes work, using head-mounted displays.</p></figure>
+<figure><img loading="lazy" src="img/points.webp" alt="Feature points found on a rock surface by a camera"><span class="ja" lang="ja">機械の視覚</span><h3>Computer vision</h3><p>Finding the position of a camera, and of the objects around it, from images alone.</p></figure>
+<figure><img loading="lazy" src="img/route.webp" alt="A climbing route drawn over a rock face"><span class="ja" lang="ja">拡張現実感</span><h3>Augmented reality</h3><p>Adding pictures and sound to the real world, including support for people who cannot see.</p></figure>
 </div><a class="more" href="publications.html">Publications</a></section>
 <section id="start"><div class="eh"><h2>How to start</h2><span class="ja" lang="ja">はじめる</span></div><div class="rows"><div class="row"><h3>Write to us first</h3><p>Email Professor Sei Ikeda in English or Japanese. Tell him who you are, what you would like to study, how you would like to join, and when. Doctoral applicants and researchers should add a one-page idea for a research topic.<br><a class="mail" href="mailto:sei@rins.ryukoku.ac.jp">sei@rins.ryukoku.ac.jp</a></p></div>
 <div class="row"><h3>Apply to the graduate school</h3><p>Degree students also take the university’s entrance examination. Check the dates, eligibility and fees in the official guidelines, which are mostly in Japanese.<br><a class="more" href="https://www.ryukoku.ac.jp/admission/nyushi/daigakuin/">Graduate admissions (Japanese)</a></p></div>
