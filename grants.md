@@ -1,3 +1,8 @@
+---
+layout: default
+title: 獲得資金
+kind: grants
+---
 # 競争的資金・奨学金獲得実績
 
 ## 奨学金

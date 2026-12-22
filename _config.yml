@@ -1,10 +1,6 @@
-theme: jekyll-theme-Slate
-# theme: jekyll-theme-minimal
 title: 池田研究室
-description: 龍谷大学先端理工学部知能情報メディア課程
-date: 2024-11-11 18:29:00
-remote_theme: pages-themes/slate@v0.2.0
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
-# show_downloads: ["true" or "false" (unquoted) to indicate whether to provide a download URL]
-# google_analytics: [Your Google Analytics tracking ID]
+description: 龍谷大学 情報学部 池田研究室
+lang: ja
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}

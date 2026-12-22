@@ -1,30 +1,48 @@
 ---
 layout: default
 title: ホーム
+kind: home
 ---
-## 研究室の方針
-龍谷大学先端理工学部知能情報メディア課程の池田研は，2024年4月に立ち上がった研究室です．
-「研究室は職業訓練所（研究者である教員の仕事を体験できるインターンシップ）」をスローガンに，実際に世の中に役立つ事を題材とした学習環境を提供します．
-本研究室で最も重視される技術は，コミュニケーション技術です．
-ここでいうコミュニケーション技術とは，単に仲間どうしで上手くやり取りするための技術という意味にとどまらず，
-技術的に複雑な事を立場が大きく異なる人に正確に分かりやすく伝え，認識する技術を含みます．
-研究室に配属されれば，動画作成技術，プレゼン技術，プログラミング，その他の研究室活動を通して，
-このコミュニケーション技術やタスク管理や情報共有などの本来必須であるにも関わらず大学教育でカバーされていない技術を鍛え抜くことができます．
-
-<div class="video-container">
-<iframe width="100%" height="360px" src="https://www.youtube.com/embed/0cD9L6xOjqo?si=lSF9mFHFEvA8efoz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{::nomarkdown}
+<main id="top">
+<div class="hero">
+<div class="say"><h1>人と機械<br><span>見るを究める</span></h1>
+<p>池田研究室のテーマは<span style="white-space:nowrap">ビジョン</span>です．「見ること」だけでなく，「見えないこと」も含みます．人の視覚，機械の視覚，拡張現実感の三つを柱に，見る力を広げ，見えない人の行動を支えます．</p></div>
+<img data-p="eyes chart hero" src="img/eyes.jpg" alt="両眼の向きを調べる眼科の検査機器">
 </div>
-
-## コンテンツ
-- [メンバー](members.html)
-- [活動](activities.html)
-- [業績](publications.html)
-- [受賞](awards.html)
-- [競争的資金・奨学金](grants.html)
-- [動画](https://www.youtube.com/@ikeda-lab)
-
-## アクセス
-〒520-2123 滋賀県大津市瀬田大江町横谷１−５
-龍谷大学瀬田学舎6号館 研究室14（203），学生実験室10（B111）
-
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1300!2d135.9408254!3d34.9640092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60016d07974057f7%3A0xcdc4f8daf49f98f6!2s%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%206%E5%8F%B7%E9%A4%A8!5e0!3m2!1sja!2sjp!4v1797953962072!5m2!1sja!2sjp" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<section id="kenkyu">
+<div class="eye" style="margin-top:0"><h2>人の視覚<small>ヒューマンビジョン</small></h2><p>人は，どこを，どのように見ているのか．眼の動きと視覚の働きを正しく測ることから，見るしくみに迫ります．</p></div>
+<div class="half">
+<figure><svg viewBox="0 0 400 300" role="img" aria-label="視線の動きの模式図"><g fill="none" stroke="#1d1f1e" stroke-width="1.2"><path d="M70 206 128 96 206 142 292 74 338 178 238 232"/></g><g fill="#1d1f1e" fill-opacity=".13" stroke="#1d1f1e" stroke-width="1.2"><circle cx="70" cy="206" r="15"/><circle cx="128" cy="96" r="27"/><circle cx="206" cy="142" r="12"/><circle cx="292" cy="74" r="20"/><circle cx="338" cy="178" r="14"/></g><circle cx="238" cy="232" r="33" fill="#c8371f" fill-opacity=".85"/></svg>
+<h3>視線を測る</h3><p>人が何かをじっと見つめた瞬間を見つけ出し，それを手がかりに視線の計測を自動で合わせる方法を研究しています．歩きながらでも，見ている物が正しく分かることを目指します．</p></figure>
+<figure><img data-p="chart chart2 plates" src="img/chart.jpg" alt="両眼の動きを調べる検査の図"><h3>視覚の働きを調べる</h3><p>斜視，視力，色覚などの検査を，ゴーグル型の装置ひとつで行う方法を研究しています．従来の検査機器とも比べながら，確かさを調べています．</p></figure></div>
+<div class="eye"><h2>機械の視覚<small>コンピュータビジョン</small></h2><p>カメラの映像から，機械は何を読み取れるのか．自分の居場所や物の位置を，映像だけから正しく求めます．</p></div>
+<div class="half">
+<figure><img data-p="points points2" src="img/points.jpg" alt="カメラ映像から見つけた目印の点"><h3>自分の場所を知る</h3><p>カメラの映像から目印となる点を見つけ，自分の位置と向きを割り出します．動くうちに少しずつたまるずれを，どう抑え，どう人に伝えるかを探っています．</p></figure>
+<figure><img src="img/rays.jpg" alt="岩壁の画像に位置を求めるための線を重ねたところ"><h3>物の位置を求める</h3><p>いくつもの場所から見た映像を照らし合わせ，物の位置を正確に求めます．離れた岩壁にある小さな金具の位置も，近づかずに登録できることを目指します．</p></figure></div>
+<div class="eye"><h2>拡張現実感<small>AR</small></h2><p>読み取った情報を，どうすれば人に役立つ形で届けられるのか．目の前の世界に，情報を絵や音で重ねます．</p></div>
+<div class="half">
+<figure><img data-p="route hero" src="img/route.jpg" style="object-position:50% 38%" alt="岩壁に重ねて表示したルート"><h3>見える形で重ねる</h3><p>とっさの掛け声を文字にして見せる，岩場に登る道を描く．気づきにくいものや，そこにないものを，目の前に示します．</p></figure>
+<figure><img src="img/demo.jpg" alt="視覚障碍者のクライミングを支援する研究のデモ発表"><h3>見えない人に，音で届ける</h3><p>視覚障碍者が壁を登るとき，次に手をかける場所を，その方向から聞こえる音で伝えます．声で導く案内役に頼りきらず，自分で探しながら登れることを目指します．</p></figure></div>
+</section>
+<section id="hoshin"><div><h2>研究室は，<br>職業訓練所．</h2></div><div>
+<p>研究者である教員の仕事を，インターンシップのように体験できる場所．実際に世の中に役立つ事を題材とした学習環境を提供します．</p>
+<p>最も重視するのは，コミュニケーション技術です．仲間どうしで上手くやり取りすることにとどまらず，技術的に複雑な事を，立場が大きく異なる人に正確に分かりやすく伝え，認識する技術を含みます．</p>
+<p>動画作成，プレゼンテーション，プログラミング，その他の研究室活動を通して，大学教育ではカバーされていない技術を鍛え抜くことができます．</p>
+<a class="more" href="https://www.youtube.com/@ikeda-lab">研究室の動画を見る</a></div></section>
+<section id="hito"><h2>メンバー</h2><div class="members" data-kind="members">
+{% capture t %}{% include_relative members.md %}{% endcapture %}{{ t | split: "# 修了生" | first | split: "# メンバー" | last | markdownify }}</div>
+<a class="more" href="members.html">修了生・卒業生を見る</a></section>
+<section class="two" id="katsudo"><div><h2>最近の活動</h2><div class="latest" data-kind="activities">
+{% capture t %}{% include_relative activities.md %}{% endcapture %}{% assign n = 0 %}{% assign t = t | newline_to_br | split: "<br />" %}{% for l in t %}{% assign s = l | strip %}{% assign k = l | lstrip | slice: 0, 2 %}{% assign ind = l | remove: "
+" | slice: 0, 1 %}{% if k == "- " and ind == "-" and n < 4 %}{% assign n = n | plus: 1 %}{{ s | markdownify }}{% endif %}{% endfor %}</div>
+<a class="more" href="activities.html">すべての活動を見る</a></div>
+<div><h2>受賞</h2><div class="latest" data-kind="entries">
+{% capture t %}{% include_relative awards.md %}{% endcapture %}{% assign n = 0 %}{% assign t = t | newline_to_br | split: "<br />" %}{% for l in t %}{% assign s = l | strip %}{% assign k = l | lstrip | slice: 0, 2 %}{% assign ind = l | remove: "
+" | slice: 0, 1 %}{% if k == "- " and ind == "-" and n < 3 %}{% assign n = n | plus: 1 %}{{ s | markdownify }}{% endif %}{% endfor %}</div>
+<a class="more" href="awards.html">すべての受賞を見る</a></div></section>
+<section id="kuwawaru"><h2>研究室に加わりたい方へ</h2><p>修士・博士課程への進学，働きながらの研究，退職後の学び直し，企業や大学からの研究参加．国籍も年齢も問わず，見ることの研究に関心のある方を歓迎します．</p><a class="more" href="join-ja.html">募集について</a><a class="more" href="join.html" lang="en">Join us (English)</a></section>
+<section id="basho"><h2>交通案内</h2><p>〒520-2123 滋賀県大津市瀬田大江町横谷1-5<br>龍谷大学 瀬田キャンパス 6号館<br>研究室14（203），学生実験室10（B111）</p>
+<a class="more" href="https://maps.app.goo.gl/XARKd7ithry7agER7">地図を開く</a></section>
+</main>
+{:/nomarkdown}

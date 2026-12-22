@@ -1,3 +1,8 @@
+---
+layout: default
+title: メンバー
+kind: members
+---
 # メンバー
 
 ## 教員

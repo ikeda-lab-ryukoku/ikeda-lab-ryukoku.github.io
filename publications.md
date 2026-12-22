@@ -1,3 +1,8 @@
+---
+layout: default
+title: 業績
+kind: entries
+---
 # 研究業績
 ## 国際会議
 - Mikiya Masaoka, Rintaro Terada, and Sei Ikeda: "AR sight guide system for paraclimbing: An indoor experiment of spatial localization using active exploration", Proc. [Augmented Humans International Conference](https://augmented-humans.org/), 2026/3/16. [[pdf](https://dl.acm.org/doi/10.1145/3795011.3797424)]

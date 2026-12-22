@@ -1,3 +1,8 @@
+---
+layout: default
+title: 活動
+kind: activities
+---
 # 活動
 ## 2026年度
 - 2026/12/22 千石岩での実験
