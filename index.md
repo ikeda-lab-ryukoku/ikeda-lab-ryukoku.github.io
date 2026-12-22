@@ -20,6 +20,7 @@ title: ホーム
 - [活動](activities.html)
 - [業績](publications.html)
 - [受賞](awards.html)
+- [競争的資金・奨学金](grants.html)
 - [動画](https://www.youtube.com/@ikeda-lab)
 
 ## アクセス
