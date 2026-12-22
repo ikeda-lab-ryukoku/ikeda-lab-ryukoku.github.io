@@ -125,11 +125,11 @@
   - 場所：[大阪大学病院アイセンタ](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E9%99%84%E5%B1%9E%E7%97%85%E9%99%A2&query_place_id=ChIJB1iMg6H8AGARkABC-79Ml5M)
   - 参加：羽賀 大輝，本庄 佑多，中澤 尊，池田 聖
   - 内容：被験者の視特性計測（大型弱視鏡による被験者の斜視角と回旋角の計測、視力測定、HESS斥力試験）
-- 2025/9/25-28 The 17th Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR 2025)
+- 2025/9/25-28 [The 17th Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR 2025)](https://ceur-ws.org/Vol-4081/)
   - 場所：韓国・釜山
   - 参加：井上 想子，政岡 幹也，三木 翔太，羽賀 大輝
   - 内容：口頭発表
-- 2025/9/17-19 日本バーチャルリアリティ学会大会
+- 2025/9/17-19 [第30回 日本バーチャルリアリティ学会大会](https://conference.vrsj.org/ac2025/)
   - 場所：[立命館大学　大阪いばらきキャンパス](https://www.google.com/maps/search/?api=1&query=%E7%AB%8B%E5%91%BD%E9%A4%A8%E5%A4%A7%E5%AD%A6%20%E5%A4%A7%E9%98%AA%E3%81%84%E3%81%B0%E3%82%89%E3%81%8D%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9)
   - 参加：井上 想子，政岡 幹也，池田 聖
   - 内容：口頭発表、ポスター発表
@@ -190,7 +190,7 @@
   - 参加：田中	聖也，羽賀 大輝，五反田 季徹，島田 慎騎，日吉 陽輝，寺田 倫太郎，原田 真弥，長島 佑樹，藤井 開，井上 想子，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太
   - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/) [[地図](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)]
   - 内容：巨大手巻き寿司を作って会食
-- 2025/1/8 2024年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム
+- 2025/1/8 [2024年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム](https://sice.or.jp/org/kansai/24/sice-iscie-symp2024/2024SICE-ISCIEProgram_20241224.pdf)
   - 発表形態：口頭発表
   - 内容：羽賀大輝，池田聖：HMD内蔵視線計測器による異常眼球運動の検出
 - 2025/1/8 第36回 龍谷大学 新春技術講演会
