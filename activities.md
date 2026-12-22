@@ -1,46 +1,46 @@
 # 活動
 ## 2026年度
 - 2026/12/22 千石岩での実験
-  - 場所：千石岩
+  - 場所：[千石岩](https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E7%9F%B3%E5%B2%A9&query_place_id=ChIJuUGGgWILAWARTRWPEGwNzJ8)
   - 参加：永井 海翔，池田 聖
   - 内容：岩場のクライミングルートをARで表示するアプリ（ARトポ）において，Visual SLAM（カメラ映像から端末の位置・姿勢を推定する技術）の蓄積誤差を軽減する可視化方法を確認する実験を行った．
 - 2026/12/21 京都市立開建高等学校 高大連携プログラム
-  - 場所：瀬田キャンパス6号館 コラボレーション演習室
+  - 場所：[瀬田キャンパス6号館 コラボレーション演習室](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%206%E5%8F%B7%E9%A4%A8&query_place_id=ChIJ91dAlwdtAWAR9pif9Nr4xM0)
   - 参加：政岡 幹也，梶山 隼，豊崎 雅也，柳本 遼仁，池田 聖
   - 内容：高校1年生に対して，Meta Quest 3を用いた体験型の模擬授業を行った．
 - 2026/12/18 瀬田キャンパスPR動画撮影
-  - 場所：瀬田キャンパス
+  - 場所：[瀬田キャンパス](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加：政岡 幹也，梶山 隼，豊崎 雅也，柳本 遼仁，喜田 悠友，藤田 陽喜，池田 聖
   - 内容：瀬田キャンパスのPR動画の撮影に協力した．
 - 2026/12/18 草津東高校 模擬講義
   - 参加：池田 聖
   - 内容：高校生に対して模擬講義を行った．
 - 2026/12/12 [第5回 理工展](https://cms.edu.city.kyoto.jp/300254/weblog/136823882)
-  - 場所：京都工学院高校
+  - 場所：[京都工学院高校](https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E7%AB%8B%E4%BA%AC%E9%83%BD%E5%B7%A5%E5%AD%A6%E9%99%A2%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1&query_place_id=ChIJW1tzzg8PAWAR7kntbHhXKCs)
   - 参加：政岡 幹也，植村 颯太，作本 龍宝
   - 内容：ARゴーグルを用いた視覚障害者支援，AR像に対する視線の解析，AR SNSに関する研究成果を展示した．
 - 2026/11/26 池田研 飲み会
   - 幹事：梶山 隼
 - 2026/10/29-30 [第80回 複合現実感研究会(SIG-MR)](https://www.sigcs.org/2026/10/88.html)
-  - 場所：根室商工会議所
+  - 場所：[根室商工会議所](https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E5%AE%A4%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80&query_place_id=ChIJN12clR7TbV8Re-PX0gGMHQM)
   - 参加：井上 想子，浦宗 龍生，池田 聖
   - 内容：口頭発表2件
 - 2026/10/17 池田研 懇親会
-  - 場所：ラウンドワンスタジアム 浜大津アーカス店
+  - 場所：[ラウンドワンスタジアム 浜大津アーカス店](https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%B5%9C%E5%A4%A7%E6%B4%A5%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%B9%E5%BA%97&query_place_id=ChIJGZ6lRPUMAWARYJ8fIseDKkw)
   - 幹事：本庄 佑多，中澤 尊
   - 内容：ボウリングやバブルサッカーで懇親を深めた．
 - 2026/10/16 クライミングジムでの実験
-  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺）
+  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺） [[地図](https://www.google.com/maps/search/?api=1&query=Rock%20on%20the%20Beach%20%E4%BA%AC%E7%94%B0%E8%BE%BA&query_place_id=ChIJSQvDAhEXAWAR7DcbJ3C7IUA)]
   - 参加：植村 颯太，永井 海翔，政岡 幹也
   - 内容：AR技術を用いたクライミング支援に関する実験を実施した．
 - 2026/9/6-9 [第31回 日本バーチャルリアリティ学会大会](https://conference.vrsj.org/ac2026/)
-  - 場所：富山県立大学 射水キャンパス
+  - 場所：[富山県立大学 射水キャンパス](https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%B1%B1%E7%9C%8C%E7%AB%8B%E5%A4%A7%E5%AD%A6%20%E5%B0%84%E6%B0%B4%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJCzZwigKF918R-qBGIs2aDEA)
   - 発表：植村 颯太，作本 龍宝
   - 内容：研究発表2件
 - 2026/7/23, 8/26, 9/24 東大津高校との高大連携事業
   - 内容：「課題研究」の指導を行った．
 - 2026/8/22,23 [オープンキャンパス まなびエキスポ](https://www.ryukoku.ac.jp/nc/news/entry-19062.html)
-  - 場所：瀬田キャンパス 体育館
+  - 場所：[瀬田キャンパス 体育館](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E4%BD%93%E8%82%B2%E9%A4%A8&query_place_id=ChIJAQ6jsAdtAWARkJJo8qXMRtU)
   - 参加 (8/22)：本庄 佑多，畑中 健志朗，作本 龍宝
   - 参加 (8/23)：長島 佑樹，喜田 悠友，植村 颯太
   - 内容：新学部の宣伝のため研究紹介を行った．
@@ -49,7 +49,7 @@
   - 参加：植村 颯太，本庄 佑多，作本 龍宝，中澤 尊，畑中 健志朗，喜田 悠友，永井 海翔，長島 佑樹，井上 想子，政岡 幹也
   - 内容：ゲストハウスに宿泊し，朝夜の自炊と観光により懇親を深めた．
 - 2026/8/1 FM大阪「サタデージャンクション」収録
-  - 場所：瀬田キャンパス 8号館103号室
+  - 場所：[瀬田キャンパス 8号館103号室](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 出演：
     - DJ：川原ちかよ，遠藤 淳，藤原岬
     - 俳優：井上想良，中尾暢樹
@@ -58,34 +58,34 @@
   - 掲載
     - [『Saturday Junction Special Live Show in 龍谷大学 瀬田キャンパス』にお越しいただきありがとうございました！](https://www.kiss-fm.co.jp/junction/) 
 - 2026/8/1,2 [オープンキャンパス まなびエキスポ](https://www.ryukoku.ac.jp/nc/news/entry-19119.html)
-  - 場所：瀬田キャンパス 体育館
+  - 場所：[瀬田キャンパス 体育館](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E4%BD%93%E8%82%B2%E9%A4%A8&query_place_id=ChIJAQ6jsAdtAWARkJJo8qXMRtU)
   - 参加 (8/1)：政岡 幹也，永井 海翔，作本 龍宝
   - 参加 (8/2)：井上 想子，中澤 尊，植村 颯太
   - 内容：新学部の宣伝のため研究紹介を行った．
 - 2026/6/25 彦根東高校 訪問
   - 参加：池田 聖
 - 2026/6/20 [奈良育英高校 SDGs大学ゼミ](https://www.ikuei.ed.jp/ikuei-jh/news/hs/sdgs%E5%A4%A7%E5%AD%A6%E3%82%BC%E3%83%9F%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/)
-  - 場所：奈良育英高校
+  - 場所：[奈良育英高校](https://www.google.com/maps/search/?api=1&query=%E5%A5%88%E8%89%AF%E8%82%B2%E8%8B%B1%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1&query_place_id=ChIJP94ujdQ7AWARrea9KHCLGRs)
   - 参加：池田 聖
   - 内容：「ARによる視覚障がい者のクライミング支援」と題し，人の視覚の仕組みとARによる支援の研究を紹介する模擬講義を行った．
 - 2026/6/17,18,19,26 研究室公開
   - 内容：研究室配属に向けて，学生に研究室を公開した．
 - 2026/5/22 FM大阪「サタデージャンクション」収録
-  - 場所：瀬田キャンパス1号館理事室
+  - 場所：[瀬田キャンパス1号館理事室](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加：遠藤 淳（DJ），池田 聖（出演）
   - 内容：新学部の宣伝のための収録を行った．
 - 2026/4/3 新入生クラス会＆BYOD講習会
-  - 場所：瀬田キャンパス7号館情報実験室4，コラボレーション演習室
+  - 場所：[瀬田キャンパス7号館情報実験室4，コラボレーション演習室](https://www.google.com/maps/search/?api=1&query=34.9628733%2C135.9391494)
   - 参加：井上　想子（アシスタントスタッフ），長島 佑樹, 本庄 佑多，池田 聖
   - 内容：新入生に対して懇親イベントとBYOD講習会を行った
 
 ## 2025年度
 - 2026/3/22 春のオープンキャンパス
-  - 場所：瀬田キャンパス8号館
+  - 場所：[瀬田キャンパス8号館](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加：政岡 幹也, 植村 颯太, 本庄 佑多
   - 内容：新学部受験生向けにデモとポスターによりAHs2026の展示内容を日本語で説明した．
 - 2026/3/16-19 [Augmented Humans International Conference 2026](https://augmented-humans.org/)
-  - 場所：沖縄先端科学技術大学院大学
+  - 場所：[沖縄先端科学技術大学院大学](https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E5%A4%A7%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6%20OIST&query_place_id=ChIJnwquHx4F5TQRJMxm9BecMBA)
   - 参加：政岡 幹也, 井上　想子, 浦宗 龍生, 池田 聖
   - 内容：デモ＆ポスター発表
   - 題目：AR Sight Guide System for paraclimbing: An indoor experiment for spatial localization using active exploration
@@ -94,35 +94,35 @@
     - [国際会議AHs 2026において知能情報メディア課程の学生（池田教授グループ）がBest Demo Honorable Mentionを受賞【先端理工学部】](https://www.ryukoku.ac.jp/nc/news/entry-18308.html)
     - [国際会議AHs 2026で本学グループがBest Demo Honorable Mentionを受賞～パラクライミング支援を目指すARサイトガイド・システムが国際的に高評価～](https://www.imi.ryukoku.ac.jp/?p=17517)
 - 2026/1/17 ReTACTION Radio収録
-  - 場所：深草キャンパス 和顔館4階会議室
+  - 場所：[深草キャンパス 和顔館4階会議室](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E6%B7%B1%E8%8D%89%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJR5_KSWoPAWARrMyCj5f2UNU)
   - 参加：大抜卓人（DJ），池田 聖（出演）
   - 内容：研究，講義，生い立ちなどを含む4回分の収録を行った．
 - 2026/1/14 第37回 新春技術講演会
-  - 場所：瀬田キャンパス8号館
+  - 場所：[瀬田キャンパス8号館](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加：羽賀 大輝，井上　想子, 津波 潤一, 政岡 幹也, 坂本 晴紀，池田 聖
   - 内容：地元企業に対するポスター発表
 - 2025/12/4 池田研究室＆クラス 懇親会
-  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/)
+  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/) [[地図](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)]
   - 参加（B3）：本庄 佑多，坂本 晴紀，作本 龍宝，中澤 尊，畑中 健志朗，喜田 悠友，永井 海翔，植村 颯太
   - 参加（B4）：井上 想子，津波 潤一，原田 真弥，藤井 開，冨田 拓希，政岡 幹也，三木 翔太，横井川 陸人，山下 颯太
   - 参加（他）：羽賀 大輝，池田 聖, 学部2年生3名
   - 内容：3グループに分かれてクリスマスらしい料理を作り競った。
 - 2025/11/14 クライミングジムでの撮影
   - 参加：池田 聖，政岡 幹也
-  - 場所：Rock on the Beach（京田辺）
+  - 場所：[Rock on the Beach（京田辺）](https://www.google.com/maps/search/?api=1&query=Rock%20on%20the%20Beach%20%E4%BA%AC%E7%94%B0%E8%BE%BA&query_place_id=ChIJSQvDAhEXAWAR7DcbJ3C7IUA)
   - 内容：新学部パンフレット用の視覚障害者のクライミング支援に関する研究の実験の様子を写真撮影する取材を受けた。
 - 2025/11/14 クライミングジムでの予備実験
   - 参加：池田 聖，政岡 幹也
-  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺）
+  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺） [[地図](https://www.google.com/maps/search/?api=1&query=Rock%20on%20the%20Beach%20%E4%BA%AC%E7%94%B0%E8%BE%BA&query_place_id=ChIJSQvDAhEXAWAR7DcbJ3C7IUA)]
   - 内容：視覚障害者のクライミング支援に関する研究において試作ARシステム上の仮想物体を複数デバイスで共有して提示する機能の動作テストを実施した。
 - 2025/11/13 付属平安中学校１年生模擬講義
-  - 場所：瀬田キャンパス8号館
+  - 場所：[瀬田キャンパス8号館](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加：羽賀 大輝，井上 想子，政岡 幹也, 池田 聖
   - 内容：付属平安中学校１年生50名×2組に対してに対してHMDに関する模擬講義を実施。
     講義後Microsoft HoloLens2上で動作する「空中お絵かき」アプリ（羽賀 大輝）の体験デモを行った。
     事前に、HMDおよびアプリの操作法の習熟（11/6）に加えて12台のHMDを全生徒にスムーズに装着させ操作法を教えるリハーサル等の準備（11/12）をして臨んだ。
 - 2025/10/8 視能検査真値取得実験
-  - 場所：大阪大学病院アイセンタ
+  - 場所：[大阪大学病院アイセンタ](https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%A4%A7%E5%AD%A6%E5%8C%BB%E5%AD%A6%E9%83%A8%E9%99%84%E5%B1%9E%E7%97%85%E9%99%A2&query_place_id=ChIJB1iMg6H8AGARkABC-79Ml5M)
   - 参加：羽賀 大輝，本庄 佑多，中澤 尊，池田 聖
   - 内容：被験者の視特性計測（大型弱視鏡による被験者の斜視角と回旋角の計測、視力測定、HESS斥力試験）
 - 2025/9/25-28 The 17th Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR 2025)
@@ -130,11 +130,11 @@
   - 参加：井上 想子，政岡 幹也，三木 翔太，羽賀 大輝
   - 内容：口頭発表
 - 2025/9/17-19 日本バーチャルリアリティ学会大会
-  - 場所：立命館大学　大阪いばらきキャンパス
+  - 場所：[立命館大学　大阪いばらきキャンパス](https://www.google.com/maps/search/?api=1&query=%E7%AB%8B%E5%91%BD%E9%A4%A8%E5%A4%A7%E5%AD%A6%20%E5%A4%A7%E9%98%AA%E3%81%84%E3%81%B0%E3%82%89%E3%81%8D%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9)
   - 参加：井上 想子，政岡 幹也，池田 聖
   - 内容：口頭発表、ポスター発表
 - 2025/9/8 池田研 懇親会
-  - 場所：龍谷大学 瀬田キャンパス
+  - 場所：[龍谷大学 瀬田キャンパス](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 参加（B3）：本庄 佑多，坂本 晴紀，作本 龍宝，中澤 尊，畑中 健志朗，喜田 悠友，永井 海翔，植村 颯太
   - 参加（B4）：井上 想子，津波 潤一，原田 真弥，藤井 開，冨田 拓希，政岡 幹也，三木 翔太，横井川 陸人，山下 颯太
   - 参加（M,他）：羽賀 大輝，池田 聖
@@ -146,33 +146,33 @@
 - 2025/7/25 神戸龍谷高校との高大連携プログラム，先端理工学部研究室訪問
   - 講師：羽賀 大輝
   - 参加：井上 想子，津波 潤一，冨田 拓希，藤井 開，政岡 幹也
-  - 場所：瀬田キャンパス情報実験室4
+  - 場所：[瀬田キャンパス情報実験室4](https://www.google.com/maps/search/?api=1&query=34.9628733%2C135.9391494)
   - 内容；羽賀くんによる自身の研究内容の解説をしたのち研究室の研究デモを体験してもらった
 - 2025/5/11,12,13,16 池田研説明会
   - 参加：井上 想子，津波 潤一，冨田 拓希，原田 真弥，藤井 開，政岡 幹也，三木 翔太，山下 颯太，羽賀 大輝，池田 聖
-  - 場所：瀬田キャンパス情報実験室4
+  - 場所：[瀬田キャンパス情報実験室4](https://www.google.com/maps/search/?api=1&query=34.9628733%2C135.9391494)
   - 内容：研究室配属前のB3向け説明会，研究デモ，学生相談会
 - 2025/5/22 懇親会イベント（マリオカート競馬）
   - 幹事：津波 潤一
   - 参加：井上 想子，原田 真弥，藤井 開，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太，津波 潤一，羽賀 大輝，池田 聖
-  - 場所：瀬田キャンパス情報実験室4
+  - 場所：[瀬田キャンパス情報実験室4](https://www.google.com/maps/search/?api=1&query=34.9628733%2C135.9391494)
   - 内容：懇親会イベントとしてゼミ後にマリオカートによるゲーム大会を実施した．プレイヤーの4人以外は誰が勝利するのかを予想してポイントを賭け総合点を競った．
 - 2025/5/11 烏帽子岩にてクライミング体験
   - 幹事：津波 潤一
   - 参加：池田 聖，冨田 拓希，三木 翔太，津波 潤一
-  - 場所：烏帽子岩
+  - 場所：[烏帽子岩](https://www.google.com/maps/search/?api=1&query=%E7%83%8F%E5%B8%BD%E5%AD%90%E5%B2%A9&query_place_id=ChIJs3ou7iJhAGARSiHrVRLahyU)
   - 内容：ARを用いたクライミングルート地図作成アプリの動作テストと実際にクライミングを体験した．
 - 2025/5/7 訪問者への研究紹介
   - 参加：池田 聖，羽賀 大輝，原田 真弥，長島 佑樹，井上 想子，冨田 拓希，政岡 幹也，三木 翔太
-  - 場所：瀬田キャンパス情報実験室4
+  - 場所：[瀬田キャンパス情報実験室4](https://www.google.com/maps/search/?api=1&query=34.9628733%2C135.9391494)
   - 内容：研究室の研究テーマの解説
 - 2025/4/25 クライミングジムでの予備実験
   - 参加：池田 聖，政岡 幹也
-  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺）
+  - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺） [[地図](https://www.google.com/maps/search/?api=1&query=Rock%20on%20the%20Beach%20%E4%BA%AC%E7%94%B0%E8%BE%BA&query_place_id=ChIJSQvDAhEXAWAR7DcbJ3C7IUA)]
   - 内容：視覚障害者のクライミング支援に関する研究において試作システムの動作テストを実施した
 - 2025/4/15 クライミングジム体験
   - 参加：池田 聖，政岡 幹也，冨田 拓希，三木 翔太
-  - 場所：ロックメイト滋賀大津店
+  - 場所：[ロックメイト滋賀大津店](https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%82%AF%E3%83%A1%E3%82%A4%E3%83%88%20%E6%BB%8B%E8%B3%80%E5%A4%A7%E6%B4%A5%E5%BA%97&query_place_id=ChIJORFhXrZyAWAR4c3n7ynemeg)
   - 内容：視覚障害者のクライミング支援に関する研究をするメンバーでインドアクライミングを体験
 - 2025/4/3 新入生交流会 & BYOD説明会の補助
   - 担当：長島 佑樹
@@ -183,12 +183,12 @@
   - 参加：池田 聖，羽賀 大輝
   - 講演：池田 聖: 視覚機能に基づくAR技術の可能性
   - 展示：羽賀 大輝：複数視機能検査の同時実施システム
-  - 場所：龍谷大学瀬田キャンパスRECホール1階小ホール
+  - 場所：[龍谷大学瀬田キャンパスRECホール1階小ホール](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
   - 掲載：[2024年度 第5回 REC BIZ-NET 研究会「AIを使った位置認識技術/AR技術の社会実装に向けて」 ～ ビルの中や地下でも迷わない! ＆ 今、見ているものは現実? ～の開催について](https://www.ryukoku.ac.jp/nc/event/entry-16026.html)
 - 2025/1/16 ゼミ懇親会
   - 幹事：横井川 陸人，政岡 幹也（＋買い出し班：山下 颯太，藤井 開）
   - 参加：田中	聖也，羽賀 大輝，五反田 季徹，島田 慎騎，日吉 陽輝，寺田 倫太郎，原田 真弥，長島 佑樹，藤井 開，井上 想子，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太
-  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/)
+  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/) [[地図](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)]
   - 内容：巨大手巻き寿司を作って会食
 - 2025/1/8 2024年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム
   - 発表形態：口頭発表
@@ -199,20 +199,20 @@
 - 2024/11/29-30 [The 16th Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR2024)](https://sigmr.vrsj.org/apmar2024/) Student Volunteer
   -  担当（11/29）：羽賀 大輝
   -  担当（11/30）：井上 想子，長島 佑樹，政岡 幹也，三木 翔太
-  -  場所；龍谷大学深草キャンパス
+  -  場所；[龍谷大学深草キャンパス](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E6%B7%B1%E8%8D%89%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJR5_KSWoPAWARrMyCj5f2UNU)
 - 2024/11/21 ゼミ（招待　LINEヤフー株式会社 浦宗　龍生，大阪大学　中嶋　紘大）
   - 参加：田中	聖也，羽賀 大輝，五反田 季徹，島田 慎騎，日吉 陽輝，寺田 倫太郎，原田 真弥，長島 佑樹，藤井 開，井上 想子，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太
   - 内容：研究，仕事などの紹介を聴講
 - 2024/11/07 ゼミ・研究室懇親会
   - 参加：田中	聖也，羽賀 大輝，五反田 季徹，島田 慎騎，日吉 陽輝，寺田 倫太郎，原田 真弥，長島 佑樹，藤井 開，井上 想子，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太
-  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/)
+  - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/) [[地図](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)]
   - 内容：餃子と広島焼きを作って会食
 - 2024/09/29 烏帽子岩にてクライミング体験
   - 参加：田中 聖也，五反田 季徹
   - 内容：ARを用いたクライミングルート地図作成アプリの動作テストと実際にクライミングを体験した
 - 2024/09/26-27 [第73回 複合現実感研究会(SIG-MR)](https://sigmr.vrsj.org/events/2024Sep.html)
   - 参加：田中 聖也，羽賀 大輝，池田 聖
-  - 場所： 利尻富士町総合交流促進施設「りぷら」
+  - 場所： [利尻富士町総合交流促進施設「りぷら」](https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E5%B0%BB%E5%AF%8C%E5%A3%AB%E7%94%BA%E7%B7%8F%E5%90%88%E4%BA%A4%E6%B5%81%E4%BF%83%E9%80%B2%E6%96%BD%E8%A8%AD%20%E3%82%8A%E3%81%B7%E3%82%89&query_place_id=ChIJBU1EaRHDD18RgQqPWAFEYAo)
   - 内容：
     - 田中聖也，外村佳伸，池田聖: 緊急時の掛け声を可視化する拡張現実感システムにおける警告機能の性能評価
     - 羽賀大輝，池田聖: HMD内蔵視線計測機の較正と複数視能検査の同時実施法の検討
