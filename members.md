@@ -38,7 +38,7 @@
 - 田中	聖也 （[HP](https://sparkling-empanada-186034.netlify.app/)）
 
 ## 2025年度 学部 卒業生 (9名)
-- 津波	純一 （[HP](https://Junichi1107.wixsite.com/portfolio)）
+- 津波	潤一 （[HP](https://Junichi1107.wixsite.com/portfolio)）
 - 原田	真弥 （[HP](https://haradashinya.jimdosite.com/)）
 - 藤井	開 （[HP](https://y220180.wixsite.com/kaisite)）
 - 井上	想子 （[HP](https://soko676.wixsite.com/mysite)）
