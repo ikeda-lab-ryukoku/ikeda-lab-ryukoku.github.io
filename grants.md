@@ -7,7 +7,7 @@
 - 羽賀 大輝: [理工学会補助](https://www.rikou.ryukoku.ac.jp/gakkai/), 50,000円，2024.
 
 ## 研究費（研究代表者）
-- 浦宗 龍生：[AI for Scienceによる科学研究革新プログラム「AI for Science萌芽的挑戦研究創出事業（SPReAD）」](https://www.mext.go.jp/aifors_spread/), 令和8年度 第2回公募, 3,900,000円, 2026.
+- 浦宗 龍生 "3次元頭部移動環境における未較正固視検出のための特徴解明と新モデル構築", [AI for Scienceによる科学研究革新プログラム「AI for Science萌芽的挑戦研究創出事業（SPReAD）」](https://www.mext.go.jp/aifors_spread/), 令和8年度 第2回公募, 3,900,000円, 2026. [[Web](https://www.ryukoku.ac.jp/nc/news/entry-19355.html)]
 - 池田 聖 "HMD上での視線較正と複数視機能検査の同時実施インタフェース", 科学研究費補助金 基盤研究（C）, 3,500,000円, 2025年度-2027年
  
 ## 研究費（分担）
