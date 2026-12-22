@@ -1,0 +1,15 @@
+{% assign d = page.url | split: "/" | size | minus: 2 %}{% capture r %}{% for i in (1..d) %}{% if d > 0 %}../{% endif %}{% endfor %}{% endcapture %}{% assign r = r | strip %}<!DOCTYPE html>
+<html lang="{{ page.lang | default: "ja" }}"><head><meta charset="utf-8">
+<title>{% if page.path == "index.md" %}池田研究室｜龍谷大学 情報学部{% else %}{{ page.title }}{% if page.lang == "en" %} | Ikeda Laboratory, Ryukoku University{% else %}｜池田研究室{% endif %}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<link rel="stylesheet" href="{{r}}assets/site.css"></head><body{% if page.lang == "en" %} class="en"{% endif %}>
+<header><a href="{{r}}index.html">{% if page.lang == "en" %}Ikeda Laboratory<small>Ryukoku University, Japan</small>{% else %}池田研究室<small>龍谷大学 情報学部</small>{% endif %}</a>
+<button id="m" aria-expanded="false" aria-controls="n"><span>{% if page.lang == "en" %}Menu{% else %}目次{% endif %}</span><i></i></button>
+<nav id="n">{% if page.lang == "en" %}<a href="#who">Who we welcome</a><a href="#looking">Who we look for</a><a href="#research">Research</a><a href="#start">How to start</a><a href="{{r}}join-ja.html">日本語</a>{% else %}<a href="{{r}}index.html#kenkyu">研究</a><a href="{{r}}index.html#hoshin">方針</a><a href="{{r}}members.html"{% if page.path == "members.md" %} aria-current="page"{% endif %}>メンバー</a><a href="{{r}}activities.html"{% if page.path == "activities.md" %} aria-current="page"{% endif %}>活動</a><a href="{{r}}publications.html"{% if page.path == "publications.md" %} aria-current="page"{% endif %}>業績</a><a href="{{r}}awards.html"{% if page.path == "awards.md" %} aria-current="page"{% endif %}>受賞</a><a href="{{r}}grants.html"{% if page.path == "grants.md" %} aria-current="page"{% endif %}>獲得資金</a><a href="{{r}}join-ja.html"{% if page.path == "join-ja.md" %} aria-current="page"{% endif %}>募集</a><a href="{{r}}index.html#basho">交通案内</a><a href="{{r}}join.html">English</a>{% endif %}</nav></header>
+{% if page.kind == "home" or page.lang == "en" %}{{ content }}{% elsif page.kind %}<main><section class="sub"><h1>{{ page.title }}</h1><div class="body" data-kind="{{ page.kind }}">
+{{ content }}</div></section></main>{% else %}<main><section class="plain">{{ content }}</section></main>{% endif %}
+<footer>{% if page.lang == "en" %}Ikeda Laboratory, Ryukoku University, Japan{% else %}龍谷大学 情報学部 池田研究室{% endif %}</footer>
+<script src="{{r}}assets/site.js"></script></body></html>
