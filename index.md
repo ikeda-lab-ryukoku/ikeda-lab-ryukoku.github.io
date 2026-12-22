@@ -27,4 +27,4 @@ title: ホーム
 〒520-2123 滋賀県大津市瀬田大江町横谷１−５
 龍谷大学瀬田学舎6号館 研究室14（203），学生実験室10（B111）
 
-<iframe src="https://www.google.com/maps?q=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%EF%BC%88%E7%80%AC%E7%94%B0%E5%AD%A6%E8%88%8E%EF%BC%89&z=17&hl=ja&output=embed" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1300!2d135.9408254!3d34.9640092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60016d07974057f7%3A0xcdc4f8daf49f98f6!2s%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9%206%E5%8F%B7%E9%A4%A8!5e0!3m2!1sja!2sjp!4v1797953962072!5m2!1sja!2sjp" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
