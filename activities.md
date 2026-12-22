@@ -190,7 +190,7 @@
   - 参加：田中	聖也，羽賀 大輝，五反田 季徹，島田 慎騎，日吉 陽輝，寺田 倫太郎，原田 真弥，長島 佑樹，藤井 開，井上 想子，冨田 拓希，政岡 幹也，横井川 陸人，山下 颯太，三木 翔太
   - 場所：[STEAMコモンズ Global Kitchen](https://steam.ryukoku.ac.jp/kitchen/) [[地図](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)]
   - 内容：巨大手巻き寿司を作って会食
-- 2025/1/8 [2024年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム](https://sice.or.jp/org/kansai/24/sice-iscie-symp2024/2024SICE-ISCIEProgram_20241224.pdf)
+- 2025/1/15 [2024年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム](https://sice.or.jp/org/kansai/24/sice-iscie-symp2024/2024SICE-ISCIEProgram_20241224.pdf)
   - 発表形態：口頭発表
   - 内容：羽賀大輝，池田聖：HMD内蔵視線計測器による異常眼球運動の検出
 - 2025/1/8 第36回 龍谷大学 新春技術講演会
