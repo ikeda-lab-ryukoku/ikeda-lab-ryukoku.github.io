@@ -4,13 +4,13 @@ kind: article
 title: 知能情報メディアセミナー
 heading: "知能情報\nメディアセミナー"
 day: 後期　3年生
-lead: 研究に使う技術を，初めての人にも伝わる動画にする．
+lead: 勉強のための勉強は，<br>もう終わり．
 back: lectures/index.html
 backname: 教育のページに戻る
 ---
-研究室に入った3年生が，最初に取り組むゼミです．これから使う技術を自分で調べて試し，解説動画にまとめて公開します．
+「少しでもいいから，世の中の役に立つ仕事をする」．池田研究室に入った3年生は，その最初の仕事として動画を作ります．自分の研究に使う技術を調べて試し，解説動画にまとめて公開する，一石三鳥の活動です．
 
-人に教えるつもりで作ると，分かったつもりだった所に気づきます．筋道を立てて話す力も，技術と一緒に身につきます．公開した動画は，後輩や他大学の人の手引きにもなります．
+<ul class="points tori"><li><b>自分に</b>研究に直結する知識とノウハウ，技術を人に伝える力が身につく．</li><li><b>後輩に</b>次に同じ技術を使う人への，引き継ぎ資料になる．</li><li><b>世の中に</b>同じことを学ぶ大学生や社会人の教材になる．</li></ul>
 
 <div class="wide"><iframe loading="lazy" title="斜視・斜視検査について解説してみた！！" src="https://www.youtube.com/embed/mX6fiAnSM64?rel=0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><iframe loading="lazy" title="座標変換とは？基礎から分かりやすく解説" src="https://www.youtube.com/embed/jIsqFbCjAtY?rel=0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
