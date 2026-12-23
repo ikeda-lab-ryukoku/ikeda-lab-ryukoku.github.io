@@ -6,7 +6,7 @@ heading: "フレッシャーズ\nセミナー"
 day: 2025年度 前期　1年生
 lead: 3Dプリンタで部品を作り，身近な問題を解決する．
 back: lectures/index.html
-backname: すべての授業を見る
+backname: 教育のページに戻る
 ---
 身のまわりの困りごとを自分で見つけ，それを解決する部品を設計し，3Dプリンタで形にします．進め方と教員の作例は，[2026年度のページ](../2026_freshers-seminar/index.html)で紹介しています．
 
