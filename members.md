@@ -70,7 +70,6 @@ kind: members
 - パーソルクロステクノロジー
 - パーソルAVCテクノロジー
 - ドコモCS関西
-- DAIKO XTECH
 - BREXA Technology
 - メイテック
 - メイテックフィルダーズ
