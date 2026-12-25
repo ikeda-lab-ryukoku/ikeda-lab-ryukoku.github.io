@@ -20,6 +20,7 @@ backname: 教育のページに戻る
 <li><span>3Dプリンタで部品を作る</span><em>システムの実装</em></li>
 <li><span>実際に問題を解決できるか確かめる</span><em>実験・考察</em></li>
 <li><span>レポートにまとめる</span><em>論文の執筆</em></li>
+<li><span>発表会で，作った部品と結果を説明する</span><em>口頭発表</em></li>
 </ol>
 
 ## 教員の作例
