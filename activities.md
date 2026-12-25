@@ -20,7 +20,9 @@
   - 参加：政岡 幹也，植村 颯太，作本 龍宝
   - 内容：ARゴーグルを用いた視覚障害者支援，AR像に対する視線の解析，AR SNSに関する研究成果を展示した．
 - 2026/11/26 池田研 飲み会
+  - 場所：[魚民 草津西口駅前店](https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E6%B0%91%20%E8%8D%89%E6%B4%A5%E8%A5%BF%E5%8F%A3%E9%A7%85%E5%89%8D%E5%BA%97&query_place_id=ChIJU1UVvmxyAWARNLHdInhJ4f8)
   - 幹事：梶山 隼
+  - 参加：浦宗 龍生，井上 想子，政岡 幹也，本庄 佑多，作本 龍宝，中澤 尊，喜田 悠友，永井 海翔，長島 佑樹，豊崎 雅也，藤田 健輔，光保 唯人，梶山 隼，柳本 遼仁，池田 聖
 - 2026/10/29-30 [第80回 複合現実感研究会(SIG-MR)](https://www.sigcs.org/2026/10/88.html)
   - 場所：[根室商工会議所](https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E5%AE%A4%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AD%B0%E6%89%80&query_place_id=ChIJN12clR7TbV8Re-PX0gGMHQM)
   - 参加：井上 想子，浦宗 龍生，池田 聖
