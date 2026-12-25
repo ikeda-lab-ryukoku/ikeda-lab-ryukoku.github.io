@@ -16,6 +16,7 @@ kind: home
 <div class="q"><figure><svg viewBox="0 0 400 300" role="img" aria-label="いくつもの場所から見た線が，一点で交わる模式図"><g fill="none" stroke="#1d1f1e" stroke-width="1.2"><path fill="#1d1f1e" fill-opacity=".1" d="M62 236 74.6 201.0 96.5 222.0Z"/><path d="M62 236 232.0 59.3"/><path fill="#1d1f1e" fill-opacity=".1" d="M150 262 146.8 224.9 175.5 234.9Z"/><path d="M150 262 222.5 53.4"/><path fill="#1d1f1e" fill-opacity=".1" d="M262 258 238.6 229.1 267.9 221.2Z"/><path d="M262 258 207.3 52.9"/><path fill="#1d1f1e" fill-opacity=".1" d="M346 222 311.8 207.2 334.2 186.7Z"/><path d="M346 222 196.4 58.8"/></g><circle cx="214" cy="78" r="20" fill="#c8371f" fill-opacity=".85"/></svg></figure><div><h2>それは，<br>どこにあるのか．</h2><p>いくつもの場所から見た結果を照らし合わせ，離れた物の位置を正確に求めます．手の届かない岩壁の小さな金具も，近づかずに登録できることを目指します．動くうちにたまる位置のずれを，どう人に伝えるかも探っています．</p></div></div>
 <div class="q"><figure><img loading="lazy" data-p="route hero" src="img/route.webp" style="object-position:50% 38%" alt="岩壁に重ねて表示したルート"></figure><div><h2>気づかないことを，<br>どう見せるか．</h2><p>とっさの掛け声を文字にして見せる，岩場に登る道を描く．気づきにくいものや，そこにないものを，目の前の景色に重ねて示します．</p></div></div>
 <div class="q"><figure><img loading="lazy" data-p="climb touch reach" src="img/climb.webp" alt="ゴーグル型の装置をつけて壁を登るところ"></figure><div><h2>見えない人に，<br>どう届けるか．</h2><p>視覚障碍者が壁を登るとき，次に手をかける場所を，その方向から聞こえる音で伝えます．声で導く案内役に頼りきらず，自分で探しながら登れることを目指します．</p></div></div>
+<a class="more" href="research.html">研究をくわしく見る</a>
 </section>
 <section id="hoshin"><div><h2>研究室は，<br>職業訓練所．</h2></div><div>
 <p>研究者である教員の仕事を，インターンシップのように体験できる場所．実際に世の中に役立つ事を題材とした学習環境を提供します．</p>
