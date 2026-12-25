@@ -1,4 +1,7 @@
 # 研究業績
+## 論文誌
+- Ryusei Uramune, Kazuki Sawamura, Sei Ikeda, Hiroki Ishizuka, and Osamu Oshiro: Gaze target identification on transparent displays using fixation detection in virtual reality, [ITE Transactions on Media Technology and Applications](https://www.ite.or.jp/content/MTA/)（映像情報メディア学会 英語論文誌）, 特集「3D Media Technology in the Age of XR」, 2027年1月号 掲載予定.
+
 ## 国際会議
 - Mikiya Masaoka, Rintaro Terada, and Sei Ikeda: "AR sight guide system for paraclimbing: An indoor experiment of spatial localization using active exploration", Proc. [Augmented Humans International Conference](https://augmented-humans.org/), 2026/3/16. [[pdf](https://dl.acm.org/doi/10.1145/3795011.3797424)]
 - Soko Inoue, Ryusei Uramune, and Sei Ikeda: Translational velocity in a fixation-based automatic gaze calibration method, [The 17th Asia-Pacific Workshop on Mixed and Augmented Reality (APMAR 2025)](https://ceur-ws.org/Vol-4081/), 2025/9/27.
