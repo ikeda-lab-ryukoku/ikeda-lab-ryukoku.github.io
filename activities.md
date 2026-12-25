@@ -15,7 +15,7 @@ kind: activities
   - 内容：高校1年生に対して，Meta Quest 3を用いた体験型の模擬授業を行った．
 - 2026/12/18 瀬田キャンパスPR動画撮影
   - 場所：[瀬田キャンパス](https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E8%B0%B7%E5%A4%A7%E5%AD%A6%20%E7%80%AC%E7%94%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%91%E3%82%B9&query_place_id=ChIJJTic1QdtAWAR4mTu4VaO4Z0)
-  - 参加：政岡 幹也，梶山 隼，豊崎 雅也，柳本 遼仁，喜田 悠友，藤田 陽喜，池田 聖
+  - 参加：井上 想子，政岡 幹也，梶山 隼，豊崎 雅也，柳本 遼仁，喜田 悠友，藤田 陽喜，池田 聖
   - 内容：瀬田キャンパスのPR動画の撮影に協力した．
 - 2026/12/18 草津東高校 模擬講義
   - 参加：池田 聖
@@ -33,6 +33,7 @@ kind: activities
 - 2026/10/17 池田研 懇親会
   - 場所：[ラウンドワンスタジアム 浜大津アーカス店](https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%20%E6%B5%9C%E5%A4%A7%E6%B4%A5%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%B9%E5%BA%97&query_place_id=ChIJGZ6lRPUMAWARYJ8fIseDKkw)
   - 幹事：本庄 佑多，中澤 尊
+  - 参加：井上 想子，政岡 幹也，本庄 佑多，作本 龍宝，中澤 尊，畑中 健志朗，喜田 悠友，永井 海翔，植村 颯太，長島 佑樹，豊崎 雅也，藤田 健輔，吉川 理紀，藤田 陽喜，光保 唯人，梶山 隼，柳本 遼仁，池田 聖
   - 内容：ボウリングやバブルサッカーで懇親を深めた．
 - 2026/10/16 クライミングジムでの実験
   - 場所：[Rock on the Beach](https://rock-on-the-beach.com/)（京田辺） [[地図](https://www.google.com/maps/search/?api=1&query=Rock%20on%20the%20Beach%20%E4%BA%AC%E7%94%B0%E8%BE%BA&query_place_id=ChIJSQvDAhEXAWAR7DcbJ3C7IUA)]
