@@ -33,7 +33,7 @@ kind: members
 - 藤田	陽喜
 - 光保	唯人
 - 梶山	隼
-- 柳本	遼仁
+- 柳本	遼仁 （[HP](https://yanagimoto-haruhito.github.io/)）
 
 # 修了生
 ## 2025年度 修士 修了生 (1名)
